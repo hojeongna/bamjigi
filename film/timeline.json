@@ -1,0 +1,183 @@
+{
+ "fps": 24,
+ "shots": [
+  [
+   "drawing",
+   0,
+   120
+  ],
+  [
+   "nuzzle",
+   120,
+   240
+  ],
+  [
+   "shadow",
+   240,
+   320
+  ],
+  [
+   "rise",
+   320,
+   400
+  ],
+  [
+   "eye",
+   400,
+   440
+  ],
+  [
+   "transform",
+   440,
+   560
+  ],
+  [
+   "title",
+   560,
+   640
+  ],
+  [
+   "reveal",
+   640,
+   720
+  ],
+  [
+   "run",
+   720,
+   800
+  ],
+  [
+   "barrage",
+   800,
+   880
+  ],
+  [
+   "slash",
+   880,
+   960
+  ],
+  [
+   "climb",
+   960,
+   1040
+  ],
+  [
+   "hit",
+   1040,
+   1100
+  ],
+  [
+   "fall",
+   1100,
+   1260
+  ],
+  [
+   "charge",
+   1260,
+   1340
+  ],
+  [
+   "impact",
+   1340,
+   1420
+  ],
+  [
+   "farewell",
+   1420,
+   1540
+  ],
+  [
+   "morning",
+   1540,
+   1700
+  ],
+  [
+   "still",
+   1700,
+   1820
+  ],
+  [
+   "runs",
+   1820,
+   1960
+  ],
+  [
+   "stars",
+   1960,
+   2112
+  ]
+ ],
+ "events": {
+  "lick": 186,
+  "sigh": 218,
+  "eclipse": 244,
+  "eyesOpen": 276,
+  "whimper": 296,
+  "dogEyes": 323,
+  "struggle": 346,
+  "stand": 382,
+  "growl": 386,
+  "ignite": 424,
+  "burst": 440,
+  "swirl": 470,
+  "armor": [
+   474,
+   484,
+   492
+  ],
+  "howl": 502,
+  "leap": 562,
+  "strokes": 572,
+  "reveal": 640,
+  "roar1": 678,
+  "strikes": [
+   734,
+   754,
+   774,
+   792
+  ],
+  "dodges": [
+   812,
+   832,
+   850,
+   868
+  ],
+  "slashes": [
+   896,
+   922,
+   948
+  ],
+  "climbStart": 960,
+  "roar2": 1012,
+  "charge_orb": 1042,
+  "blast": 1066,
+  "struck": 1072,
+  "memory1": 1132,
+  "memory2": 1164,
+  "memory3": 1196,
+  "whisper": 1214,
+  "wake": 1244,
+  "ignite2": 1262,
+  "passes": [
+   1286,
+   1304,
+   1322
+  ],
+  "impact": 1342,
+  "explode": 1356,
+  "calm": 1424,
+  "touch": 1502,
+  "birds": 1546,
+  "wakeUp": 1590,
+  "call": 1636,
+  "realise": 1716,
+  "hug": 1768,
+  "motes": 1826,
+  "turn": 1880,
+  "bark": 1904,
+  "run": 1922,
+  "stars": 1996,
+  "line": 2036,
+  "endTitle": 2080
+ }
+}
